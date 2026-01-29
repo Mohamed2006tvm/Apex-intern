@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Task & Contact Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>My Portal</h1>
+        <ul>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- To-Do Section -->
+        <section id="tasks" class="card">
+            <h2>My To-Do List</h2>
+
+            <div class="todo-input">
+                <input type="text" id="taskInput" placeholder="Enter a task" />
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact" class="card">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="name" />
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" />
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" id="phone" />
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <select id="subject">
+                        <option value="">Select a subject</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="project">Project Discussion</option>
+                        <option value="feedback">Feedback</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="message"></textarea>
+                    <small class="error"></small>
+                </div>
+
+                <div class=" checkbox-group">
+                    <input type="checkbox" id="agree" />
+                    <label for="agree">I agree to the terms</label>
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
